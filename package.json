@@ -1,0 +1,20 @@
+{
+  "name": "ratings-engine",
+  "version": "1.0.0",
+  "description": "CLI tool that computes explainable football player and coach ratings from the Wyscout World Cup 2018 dataset.",
+  "type": "module",
+  "bin": {
+    "ratings-engine": "./bin/cli.js"
+  },
+  "scripts": {
+    "build": "node bin/cli.js build",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "commander": "^12.1.0"
+  }
+}
